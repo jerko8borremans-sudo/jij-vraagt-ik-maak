@@ -1,0 +1,4 @@
+document.querySelectorAll('.menu-toggle').forEach(button=>button.addEventListener('click',()=>{const nav=document.querySelector('.nav');const open=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(open));}));
+document.querySelectorAll('#year').forEach(el=>el.textContent=new Date().getFullYear());
+const form=document.querySelector('#request-form');
+if(form){form.addEventListener('submit',event=>{event.preventDefault();const name=document.querySelector('#name').value.trim();const kind=document.querySelector('#kind').value;const idea=document.querySelector('#idea').value.trim();document.querySelector('#form-result').textContent=`Je aanvraagtekst is klaar!\n\nHallo, ik ben ${name}. Ik zou graag een ${kind.toLowerCase()} willen laten maken.\n\nMijn idee: ${idea}\n\nKun je laten weten of dit mogelijk is?`;});}
